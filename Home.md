@@ -11,6 +11,7 @@ When ever you want to do a release follow these steps.
     * Revision -> grunt bump
     * Minor -> grunt bump:minor
     * Major -> grunt bump:major
+7. Once Travis CI build has completed, make sure you're working directory is clean and run `npm publish` while in root of project
 
 [1]: https://travis-ci.org/ExactTarget/Fuel-Node-SOAP
 [2]: http://semver.org/
