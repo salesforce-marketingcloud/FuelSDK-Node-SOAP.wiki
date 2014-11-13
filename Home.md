@@ -8,9 +8,9 @@ When ever you want to do a release follow these steps.
 4. Determine type of release. We use [semantic versioning][2]
 5. Update [README.md][3] with release notes (don't commit)
 6. Run grunt bump command to increment `package.json` version, commit changes (to readme and package.json), tag changes, and push to upstream (main ET repo).
-    * Revision -> grunt bump
-    * Minor -> grunt bump:minor
-    * Major -> grunt bump:major
+    * Revision -> `grunt bump`
+    * Minor -> `grunt bump:minor`
+    * Major -> `grunt bump:major`
 7. Once Travis CI build has completed, make sure you're working directory is clean and run `npm publish` while in root of project
 
 [1]: https://travis-ci.org/ExactTarget/Fuel-Node-SOAP
